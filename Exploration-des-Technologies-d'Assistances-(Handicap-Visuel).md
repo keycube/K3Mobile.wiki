@@ -21,7 +21,12 @@ L'usage d'un clavier externe est une pratique courante pour la saisie de textes 
 
    * Il utilise le protocole Bluetooth HID (Human Interface Device), le même que celui utilisé par un clavier Bluetooth standard.
 
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/483ae69c-c528-42f4-bca4-9fe60ecfdc23" />
+
 * **Afficheurs Braille éphémères** : Dispositifs qui traduisent en temps réel le texte de l'écran en caractères braille tactiles via des picots mobiles.
+
+<img width="200" height="150" alt="image" src="https://github.com/user-attachments/assets/a00ee0df-17af-488c-8220-b1cf78c0a245" />
+
 
 * **Application pour le projet** : En supportant les claviers Bluetooth standards, AudioType devient naturellement compatible avec des dispositifs spécialisés comme le Hable One.
 
