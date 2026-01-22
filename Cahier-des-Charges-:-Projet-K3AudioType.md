@@ -64,8 +64,8 @@ K3AudioType est une application Android développée en **Java** permettant de s
 ***
 
 # 6. Roadmap (Évolutions prossibles)
-* Multi-langues : Ajout de dictionnaires anglais et espagnol.
+* **Multi-langues** : Ajout de dictionnaires anglais et espagnol.
 
-* Import Personnalisé : Possibilité d'importer ses propres fichiers .txt pour les transformer en dictées.
+* **Import Personnalisé** : Possibilité d'importer ses propres fichiers .txt pour les transformer en dictées.
 
-* Leaderboard : Comparaison des scores avec d'autres utilisateurs via une base de données distante.
+* **Leaderboard** : Comparaison des scores avec d'autres utilisateurs via une base de données distante.
