@@ -55,11 +55,9 @@ K3AudioType est une application Android développée en **Java** permettant de s
 
 4. **Action** :
 
-> * L'app dicte une phrase.
-
-> * L'utilisateur tape sur le clavier Bluetooth.
-
-> * L'app confirme la réussite par un signal sonore et passe à la suite.
+   * L'app dicte une phrase.
+   * L'utilisateur tape sur le clavier Bluetooth.
+   * L'app confirme la réussite par un signal sonore et passe à la suite.
 
 5. **Bilan** : En fin de trajet, l'utilisateur consulte ses statistiques de progression sur son tableau de bord.
 
