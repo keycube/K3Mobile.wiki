@@ -37,10 +37,6 @@ Le développement d'AudioType doit respecter les principes du Design Universel.
 
 * **WCAG (Web Content Accessibility Guidelines)** : Bien que destinées au Web, ces règles s'appliquent aux applications mobiles, notamment sur le ratio de contraste et la taille des cibles tactiles.
 
-* **Content Descriptions** : En Java, chaque élément graphique doit être "étiqueté" pour être compris par les outils d'assistance.
-
-   * Exemple : `view.setContentDescription("Bouton de démarrage de la dictée");`
-
 * **Gestion du Focus** : Indispensable pour que le clavier physique envoie les données au bon endroit dès l'ouverture de l'application.
 
 ***
