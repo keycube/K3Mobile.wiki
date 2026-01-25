@@ -50,8 +50,8 @@ Le développement d'AudioType doit respecter les principes du Design Universel.
 ***
 
 # 6. Bibliographie et Ressources de Veille
-* [accessibility.google.com](https://accessibility.google.com/)
-* [accessibility.orange.com](https://accessibility.orange.com/fr/mobile/)
+* [accessibility.google.com](https://support.google.com/accessibility/?hl=en#topic=9071908)
+* [accessibility.orange.com](https://a11y-guidelines.orange.com/fr/mobile/)
 * [Documentation officielle Android sur l'accessibilité](https://developer.android.com/guide/topics/ui/accessibility?hl=fr)
 * [Hable One - Guide d'utilisation pour la saisie en poche](https://www.iamhable.com/en-am)
 * [Association Valentin Haüy (AVH) - Fiches techniques sur le matériel adapté](https://magasin.avh.asso.fr/)
