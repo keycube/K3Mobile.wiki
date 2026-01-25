@@ -1,5 +1,5 @@
 # 1. Description du Projet
-K3AudioType est une application Android développée en **Java** permettant de s'entraîner à la dactylographie sans regarder l'écran. L'utilisateur écoute une dictée via la synthèse vocale et saisit le texte sur un clavier Bluetooth externe. L'application est optimisée pour une utilisation "nomade" (téléphone dans la poche, écouteurs aux oreilles).
+K3AudioType est une application Android développée en **Kotlin** permettant de s'entraîner à la dactylographie sans regarder l'écran. L'utilisateur écoute une dictée via la synthèse vocale et saisit le texte sur un clavier Bluetooth externe. L'application est optimisée pour une utilisation "nomade" (téléphone dans la poche, écouteurs aux oreilles).
 
 ***
 
@@ -38,7 +38,7 @@ K3AudioType est une application Android développée en **Java** permettant de s
 
 # 4. Spécifications Techniques
 **Architecture logicielle**
-* **Langage** : Java (Android SDK).
+* **Langage** : Kotlin.
 
 * **Gestion des données** : Base de données locale Room (Persistance des phrases et des scores).
 
@@ -49,7 +49,7 @@ K3AudioType est une application Android développée en **Java** permettant de s
 # 5. Workflow Utilisateur (Scénario d'usage)
 1. **Initialisation** : L'utilisateur connecte son clavier Bluetooth et ses écouteurs.
 
-2. **Configuration** : Choix du niveau de difficulté (mots, phrases courtes ou textes longs) dans l'interface Java.
+2. **Configuration** : Choix du niveau de difficulté (mots, phrases courtes ou textes longs).
 
 3. **Mise en poche** : L'utilisateur verrouille son écran. Le Service prend le relais.
 
