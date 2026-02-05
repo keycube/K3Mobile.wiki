@@ -24,8 +24,8 @@ Les étapes clés :
 # 3. Structure Technique (Kotlin)
 Voici comment structurer la classe principale pour assurer la stabilité en mode "nomade" :
 
-Kotlin
-``
+
+```kotlin
 class TypingService : Service() {
 
     private lateinit var tts: TextToSpeech
@@ -56,7 +56,7 @@ class TypingService : Service() {
         super.onDestroy()
     }
 }
-``
+```
 
 # 4. Points d'attention pour le mode "Poche"
 * **Wakelocks** : Bien que le ``Foreground Service`` aide, l'utilisation d'un ``Partial WakeLock`` peut être nécessaire si vous traitez des données complexes pour éviter que le CPU ne s'endorme.
