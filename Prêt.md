@@ -1,1 +1,0 @@
-* Clavier Keychron avec cable et emballage
